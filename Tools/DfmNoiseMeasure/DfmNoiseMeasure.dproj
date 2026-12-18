@@ -64,7 +64,7 @@
         <SanitizedProjectName>DfmNoiseMeasure</SanitizedProjectName>
         <DCC_DcuOutput>.\lib\$(Platform)\$(Config)</DCC_DcuOutput>
         <DCC_ExeOutput>.\bin\$(Platform)\$(Config)</DCC_ExeOutput>
-        <DCC_UnitSearchPath>D:\GITLAKRTL\Lib\$(Platform)\$(Config);..\..\Shared\PascalParser;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
+        <DCC_UnitSearchPath>..\..\Shared\PascalParser;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
         <DCC_GenerateStackFrames>true</DCC_GenerateStackFrames>
         <DCC_Namespace>System.Win;Winapi;System;$(DCC_Namespace)</DCC_Namespace>
         <DCC_OutputLSIFFile>false</DCC_OutputLSIFFile>
@@ -88,7 +88,7 @@
         <Manifest_File>$(BDS)\bin\default_app.manifest</Manifest_File>
     </PropertyGroup>
     <PropertyGroup Condition="'$(Cfg_1)'!=''">
-        <DCC_UnitSearchPath>D:\GITLAKRTL\Lib\$(Platform)\$(Config);$(BDS)\lib\$(Platform)\debug;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
+        <DCC_UnitSearchPath>$(BDS)\lib\$(Platform)\debug;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
         <DCC_DebugInfoInExe>true</DCC_DebugInfoInExe>
         <DCC_Define>DEBUG;$(DCC_Define)</DCC_Define>
         <DCC_IntegerOverflowCheck>true</DCC_IntegerOverflowCheck>
@@ -108,8 +108,8 @@
         <VerInfo_MajorVer>1</VerInfo_MajorVer>
         <VerInfo_MinorVer>2</VerInfo_MinorVer>
         <VerInfo_Release>1</VerInfo_Release>
-        <VerInfo_Build>2</VerInfo_Build>
-        <VerInfo_Keys>FileDescription=DFM noise measurement;FileVersion=1.2.1.2;ProgramID=com.gitlak.DfmNoiseMeasure;ProductName=DfmNoiseMeasure;ProductVersion=1.2.1.2</VerInfo_Keys>
+        <VerInfo_Build>3</VerInfo_Build>
+        <VerInfo_Keys>FileDescription=DFM noise measurement;FileVersion=1.2.1.3;ProgramID=com.gitlak.DfmNoiseMeasure;ProductName=DfmNoiseMeasure;ProductVersion=1.2.1.3</VerInfo_Keys>
     </PropertyGroup>
     <PropertyGroup Condition="'$(Cfg_2)'!=''">
         <DCC_DebugInformation>0</DCC_DebugInformation>
@@ -130,8 +130,8 @@
         <VerInfo_MajorVer>1</VerInfo_MajorVer>
         <VerInfo_MinorVer>2</VerInfo_MinorVer>
         <VerInfo_Release>1</VerInfo_Release>
-        <VerInfo_Build>15</VerInfo_Build>
-        <VerInfo_Keys>FileDescription=DFM noise measurement;FileVersion=1.2.1.15;ProgramID=com.gitlak.DfmNoiseMeasure;ProductName=DfmNoiseMeasure;ProductVersion=1.2.1.15</VerInfo_Keys>
+        <VerInfo_Build>16</VerInfo_Build>
+        <VerInfo_Keys>FileDescription=DFM noise measurement;FileVersion=1.2.1.16;ProgramID=com.gitlak.DfmNoiseMeasure;ProductName=DfmNoiseMeasure;ProductVersion=1.2.1.16</VerInfo_Keys>
     </PropertyGroup>
     <ItemGroup>
         <DelphiCompile Include="$(MainSource)">

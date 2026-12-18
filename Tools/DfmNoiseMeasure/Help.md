@@ -12,7 +12,7 @@ its three DFM cleaners ( after a review of Cesar Romero's
 `..\..\Shared\PascalParser\gllDelphiDFMParser.pas` and `gllDfmCompare.pas` ( the comparison, shared with the
 DFM Link Guard in the DDevExtensions DLL ), the guard's own rule in
 `..\..\Code\DDevExtensions\Source\DfmLinkGuard\DfmLinkGuardCore.pas`, and `DfmLinkCheck.pas` ( the `links`
-decisions, tested by `TestDfmLinkCheckDUnitX` in the DDevExtensions suite ).  It links GITLAKRTL first.  Output:
+decisions, tested by `TestDfmLinkCheckDUnitX` in the DDevExtensions suite ).  Output:
 `bin\$(Platform)\$(Config)`.
 
 ## Commands
