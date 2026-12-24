@@ -1,5 +1,9 @@
 # DDevExtensions
 
+> **Version 4 replaces this version for Delphi 13.  It is in beta:** [download it here](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases), or [read about it first](https://github.com/ijbranch/DDevExtensionsV4-Beta#readme).  It works in the 32-bit and the 64-bit IDE.  It is the compiled plug-in and its installer; the source is not published at the moment.
+>
+> This repository holds version 3, whose last release is 3.28.47.  There will be no further V3 releases, but it stays available for Delphi versions older than 13.
+
 With full acknowledgement of Andreas Hausladen .  His Homepage: https://www.idefixpack.de/ddev
 
 In addition, to anybody else who has contributed over the years.  By the git histories of Andreas's repository ( https://github.com/ahausladen/DDevExtensions ) and the DelphiPraxis fork this one builds on: TetzkatLipHoka, Bart Coppens, Sven Harazim, Fred Schetterer, Stefan Glienke, cmgeuze, baka0815, kalwados, Hiroyuki Hori, Zane Duffield, Oliver Rick, Michael Koch and Joshua Gardner.
