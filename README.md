@@ -1,6 +1,6 @@
 # DDevExtensions
 
-> **Version 4 replaces this version for Delphi 13.  It is in beta:** [download it here](https://github.com/ijbranch/DDevExtensionsV4-Beta/releases), or [read about it first](https://github.com/ijbranch/DDevExtensionsV4-Beta#readme).  It works in the 32-bit and the 64-bit IDE.  It is the compiled plug-in and its installer; the source is not published at the moment.
+> **Version 4 replaces this version for Delphi 13:** [download it](https://github.com/ijbranch/DDevExtensionsV4/releases/latest), or [read about it first](https://github.com/ijbranch/DDevExtensionsV4#readme).  It works in the 32-bit and the 64-bit IDE, and its complete source is there too.
 >
 > This repository holds version 3, whose last release is 3.28.47.  There will be no further V3 releases, but it stays available for Delphi versions older than 13.
 
